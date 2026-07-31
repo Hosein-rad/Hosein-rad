@@ -14,7 +14,7 @@ I'm a former English teacher turned self-taught front-end developer, currently b
 I got into programming not just because I love coding, but because I wanted to live and work intentionally and internationally.
 > *"Skill acquisition is one of the top priorities of mine. I want a craft, not just a job — one where every month, I’d be better than the last."*
 
-- 🏙️ Moved from Yasuj to Tehran to pursue this path, and I won't stop here :)
+- 🏙️ Moved from Yasuj to Tehran to pursue this path, and I won't stop here.
 - ⚡ I don't wait for permission. I build.
 - 🧠 **A systems thinker**
 - 🎯 **Current mission**: building products, solving real problems, and learning from better engineers.
